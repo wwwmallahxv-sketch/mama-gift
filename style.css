@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+p {
+    color: #fff;
+}
+
+:root {
+    --dark-color: #000;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: var(--dark-color);
+    overflow: hidden;
+    perspective: 1000px;
+    position: relative;
+}
+
+.night {
+    position: fixed;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    width: 100%;
+    height: 100%;
+    filter: blur(0.1vmin);
+    background-image: radial-gradient(ellipse at top, transparent 0%, var(--dark-color)),
+        radial-gradient(ellipse at bottom, var(--dark-color), #91e9ff33), repeating-linear-gradient(220deg, rgb(0, 0, 0) 0px,
+            rgb(0, 0, 0) 19px, transparent 19px, transparent 22px), repeating-linear-gradient(189deg, rgb(0, 0, 0) 0px, rgb(0, 0, 0) 19px, transparent 19px, transparent 22px),
+        repeating-linear-gradient(148deg, rgb(0, 0, 0) 0px, rgb(0, 0, 0) 19px, transparent 19px, transparent 22px), linear-gradient(90deg, rgb(7, 107, 42), rgb(240, 240, 240));
+}
+
+.main {
+    position: absolute;
+    top: 50%;
+    left: 35%;
+}
+
+button {
+    padding: 8px 83px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(24, 45, 32);
+    color: rgba(145, 233, 255, 0.2);
+    position: absolute;
+    top: 150 px;
+    left: 100px;
+}
+
+
+a {
+    text-decoration: none;
+    color: #91e9ff33;
+}
