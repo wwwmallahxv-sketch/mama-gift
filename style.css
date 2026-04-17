@@ -38,9 +38,13 @@ body {
 }
 
 .main {
+    margin: 50px;
+    display: block;
+    align-items: center;
+    justify-content: center;
     position: absolute;
-    top: 50%;
-    left: 35%;
+    top: 30%;
+
 }
 
 button {
